@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+secrets/
+credentials/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+.memory-extraction-*.log
+
+# State files (keep templates, ignore runtime)
+workspaces/*/state/*.json
+!workspaces/*/state/.gitkeep
+
+# Learnings (runtime data, not templates)
+workspaces/*/.learnings/*.md
+!workspaces/*/.learnings/.gitkeep
+
+# ACP messages (runtime)
+acp-messages/*.json
+
+# Node
+node_modules/
